@@ -1,0 +1,92 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+section {
+  padding: 2rem 1rem;
+  max-width: 1400px;
+  margin: auto;
+  text-align: left;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+h3
+ {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1a1a1a;
+  padding: 1rem 6.8rem ;
+  text-align: left;
+  transition: text alig 0.3s ease;
+}
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(69, 93, 202, 0.719);
+  overflow: hidden;
+  flex: 1 1 calc(33.333% - 2rem);
+  max-width: 350px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card div 
+{
+  padding: 1.5rem 1.2rem;
+
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  background-color: #cdd2e7;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin: 0.5rem 0;
+  color: #222;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.card h4:last-child,
+.price {
+  font-weight: bold;
+  color: #020a13;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 992px) {
+  .card {
+    flex: 1 1 calc(50% - 2rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    flex: 1 1 90%;
+    max-width: 360px;
+    margin:0 auto;    
+  }
+  h3{
+    text-align: center;
+  }
+  
+}
